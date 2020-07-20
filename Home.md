@@ -1,4 +1,9 @@
-#PHP 7 instead of php 5
+# Wordpress installation in ubuntu
+
+https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-lamp-on-ubuntu-18-04
+https://ubuntu.com/tutorials/install-and-configure-wordpress#3-configure-apache-for-wordpress
+
+# PHP 7 instead of php 5
 Install php
 
 https://stackoverflow.com/questions/35988990/how-to-enable-php7-module-in-apache#35990093
