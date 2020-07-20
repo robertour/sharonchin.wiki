@@ -29,14 +29,14 @@ service apache2 restart
 1. Install less:
 
 ```
-npm install less -g
+npm install less@1.4.1 -g
 ```
 
-2. Install clean-css:
+2. (NO) Install clean-css (only for the latest version of less which breaks the code):
 
 
 ```
-npm install -g less-plugin-clean-css
+#npm install -g less-plugin-clean-css
 ```
 
 3. Back up `css/sharon-bootstrap.min.css`
@@ -47,7 +47,12 @@ npm install -g less-plugin-clean-css
 
 5. Compile and compress less:
 
+```
+lessc -x bootstrap.less ../css/sharon-bootstrap.min.css
+```
 
+
+For the newest version that breaks the css
 ```
 lessc bootstrap.less --clean-css="--s1 --advanced --compatibility=ie8" ../css/sharon-bootstrap.min.css
 ```
