@@ -1,3 +1,7 @@
+# Import the database
+
+cat SQLDUMP.sql.gz | mysql -u USERNAME -p -h localhost DATABASE_NAME
+
 # Wordpress installation in ubuntu
 
 https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-lamp-on-ubuntu-18-04
