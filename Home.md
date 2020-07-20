@@ -1,3 +1,20 @@
+#PHP 7 instead of php 5
+Install php
+
+https://stackoverflow.com/questions/35988990/how-to-enable-php7-module-in-apache#35990093
+
+First, disable the php5 module:
+
+a2dismod php5.6
+
+then, enable the php7 module:
+
+a2enmod php7.4
+
+Next, reload/restart the Apache service:
+
+service apache2 restart
+
 # Less
 
 
